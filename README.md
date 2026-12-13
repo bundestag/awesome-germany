@@ -78,6 +78,7 @@ This list is about [fiscal financed public projects](https://publiccode.eu/) or 
 - [Data Guide](https://github.com/datenguide/datenguide): Guide and tools explaining how to use official German statistics sites
 - [FOSS Warn](https://github.com/nucleus-ffm/foss_warn): App with official warnings
 - [Freifunk](https://freifunk.net/): Open communication networks
+- [404ME](https://github.com/DamienDrash/404me): Open-source local app (alpha) that helps citizens ask data brokers and people-search sites to delete their personal data under the GDPR and prepares complaints to data protection authorities, including the German federal and state authorities
 
 # Other governments
 
